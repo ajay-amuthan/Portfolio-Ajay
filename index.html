@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav__logo">AJAY</div>
+      <nav class="nav__links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav__menu" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="section section--hero">
+        <div class="hero__image-container">
+          <div class="hero__photo-wrapper">
+            <div class="hero__lights">
+              <span class="light light-1"></span>
+              <span class="light light-2"></span>
+              <span class="light light-3"></span>
+              <span class="light light-4"></span>
+              <span class="light light-5"></span>
+              <span class="light light-6"></span>
+              <span class="light light-7"></span>
+              <span class="light light-8"></span>
+            </div>
+            <div class="hero__photo">
+              <img src="profile.jpg" alt="Portrait of Ajay" loading="lazy" />
+            </div>
+          </div>
+        </div>
+        <div class="hero__content">
+          <p class="hero__eyebrow">B.Tech Computer Science & Business Systems • KIT, Coimbatore</p>
+          <h1 class="hero__title">
+            Hi, I'm <span>Ajay</span><br />
+            a student developer building modern web experiences.
+          </h1>
+          <p class="hero__subtitle">
+            Second-year B.Tech (2024–2028) focused on Java, Spring Boot, and responsive UIs. Current CGPA: <strong>7.43 / 10.0</strong>.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero__stats-container">
+          <div class="hero__card">
+            <div class="hero__tag">Actively seeking internships</div>
+            <div class="hero__stats">
+              <div class="stat">
+                <span class="stat__value">7.43</span>
+                <span class="stat__label">Current CGPA</span>
+              </div>
+              <div class="stat">
+                <span class="stat__value">2024–2028</span>
+                <span class="stat__label">B.Tech CSBS</span>
+              </div>
+            </div>
+            <div class="hero__meta">
+              <span>Coimbatore, Tamil Nadu</span>
+              <span>Java | Spring Boot | HTML/CSS/JS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="section__header">
+          <h2>About</h2>
+          <p>A quick introduction</p>
+        </div>
+        <div class="section__grid section__grid--two">
+          <div>
+            <p>
+              I'm a B.Tech Computer Science and Business Systems student at
+              <strong>Kalaignarkarunanidhi Institute of Technology, Tamil Nadu</strong>,
+              currently in my second year (2024–2028). I enjoy building clean,
+              responsive interfaces and reliable backends in Java.
+            </p>
+            <p>
+              I'm strengthening my skills in Spring Boot, RESTful APIs, and
+              front-end fundamentals to create useful, performant student
+              projects and internship-ready work.
+            </p>
+          </div>
+          <div class="about__highlights">
+            <div class="chip-list">
+              <span class="chip">Java</span>
+              <span class="chip">Spring Boot</span>
+              <span class="chip">Maven</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Git</span>
+              <span class="chip">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section section--alt">
+        <div class="section__header">
+          <h2>Projects</h2>
+          <p>Highlighted academic and personal work</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card__badge">Java • Maven</div>
+            <h3 class="card__title">To-Do Application</h3>
+            <p class="card__body">
+              Java-based to-do manager with create, update, and delete features,
+              built with Maven for structured dependencies and easy maintenance.
+            </p>
+            <div class="card__footer">
+              <span class="tag">Java</span>
+              <span class="tag">Maven</span>
+              <span class="tag">CLI / Desktop</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__badge">Full Stack</div>
+            <h3 class="card__title">E-kart</h3>
+            <p class="card__body">
+              Full-stack e-commerce app with Spring Boot for product management,
+              user authentication, and order processing; focused on secure flows
+              and clear UI.
+            </p>
+            <div class="card__footer">
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Java</span>
+              <span class="tag">REST</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__badge">Frontend</div>
+            <h3 class="card__title">Mini Web Experiments</h3>
+            <p class="card__body">
+              Small responsive interfaces to practice layouts, forms, and clean
+              component styling with semantic HTML, CSS, and JavaScript.
+            </p>
+            <div class="card__footer">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="section__header">
+          <h2>Skills</h2>
+          <p>Tools and Technologies I use</p>
+        </div>
+        <div class="skills">
+          <div class="skills__group">
+            <h3>Languages & Backend</h3>
+            <ul>
+              <li>Java, Spring Boot</li>
+              <li>Maven</li>
+              <li>Problem solving (C, C++)</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Frontend</h3>
+            <ul>
+              <li>Semantic HTML, CSS</li>
+              <li>Responsive design</li>
+              <li>JavaScript fundamentals</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Tools & Workflow</h3>
+            <ul>
+              <li>Git & GitHub</li>
+              <li>VS Code</li>
+              <li>Collaborative, detail-oriented delivery</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Certifications & CP</h3>
+            <ul>
+              <li>NPTEL – Java Programming</li>
+              <li>CISCO – Python Essential</li>
+              <li>LeetCode: max rating 1466, 50+ solved</li>
+              <li>CodeChef: max rating 1100 (1★), 400+ problems</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section section--alt">
+        <div class="section__header">
+          <h2>Contact</h2>
+          <p>Let's build something together</p>
+        </div>
+        <div class="section__grid section__grid--two">
+          <div>
+            <p>
+              Interested in collaborating, offering an internship, or chatting
+              about projects? Reach out—I'm always eager to learn and contribute.
+            </p>
+            <ul class="contact__info">
+              <li><strong>Email:</strong> <a href="mailto:kit28.24bcb001@gmail.com">kit28.24bcb001@gmail.com</a></li>
+              <li><strong>Phone:</strong> <a href="tel:+919952522102">+91 99525 22102</a></li>
+              <li><strong>Location:</strong> Coimbatore, Tamil Nadu, India</li>
+              <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ajay-amuthan" target="_blank" rel="noopener">Ajay A</a></li>
+              <li><strong>GitHub:</strong> <a href="https://github.com/ajay-amuthan" target="_blank" rel="noopener">ajay-amuthan</a></li>
+            </ul>
+          </div>
+          <form class="contact__form" autocomplete="off">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="your@email.com"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="4"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">
+              Send Message
+            </button>
+            <p class="contact__note">
+              This demo form doesn't send emails yet. You can replace it with
+              your own backend or service.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Ajay. All rights reserved.</p>
+    </footer>
+ 
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
